@@ -16,9 +16,9 @@ sed -i -e '/format=/s/=.*/=spade_json/' /etc/camflowd.ini
 
 You can also change the default location of CamFlow output, we will asssume for the following that you are using the standard location `/tmp/audit.log`
 
-### Real-time collection
+###  Collection
 
-The Audit reporter can be started using **SPADE**'s controller:
+The CamFlow reporter can be started using **SPADE**'s controller:
 
 ```
 -> add reporter CamFlow /tmp/audit.log
